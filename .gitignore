@@ -1,0 +1,25 @@
+# Maven
+target/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+
+# Otros editores
+.idea/
+*.iml
+.vscode/
+
+# Sistema operativo
+Thumbs.db
+
+# Compilados, logs y comprimidos
+*.class
+*.log
+*.zip
+*.jar
+
+# Configuracion local con la clave (no subir)
+config.properties
