@@ -1,0 +1,4 @@
+# Copia este archivo como config.properties y ajusta los valores
+db.url=jdbc:oracle:thin:@//localhost:1521/XEPDB1
+db.user=admin_ips
+db.password=TU_CLAVE_AQUI
